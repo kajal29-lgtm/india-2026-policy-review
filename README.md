@@ -18,7 +18,6 @@ A primary-data year-end review across **8 policy, economic, and strategic sphere
 - **`charts/chart1_trade.png` – `chart8_sdgs.png`** — High-resolution (220 DPI) matplotlib charts in a unified Oxblood–Copper analogous palette.
 - **`analyze_v3.py`** — Rebuilds the 5-tab Excel workbook and all 8 charts from the CSV.
 - **`build_carousel_v3.py`** — Builds the 12-slide HTML and prints the PDF via headless Chrome.
-- **`linkedin_caption_v3.md`** — Ready-to-post caption + pinned first-comment notes.
 
 ## Slide-to-Data Index
 
