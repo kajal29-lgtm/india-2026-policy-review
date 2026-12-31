@@ -1,0 +1,45 @@
+sphere,metric,unit,prior_value,current_value,period,source_agency,source_url
+Trade,Total Exports (Merch + Services),USD Bn,NA,862.8,FY 2025-26,Commerce / PIB Note 161199,https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=161199&ModuleId=3&reg=20&lang=1
+Trade,Total Exports Apr-Nov,USD Bn,559.69,645.07,Apr-Nov FY26 vs FY27,Commerce / PIB Note 161199,https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=161199&ModuleId=3&reg=20&lang=1
+Trade,Merchandise Exports Apr-Nov,USD Bn,NA,350.85,Apr-Nov FY27 (+20.47% YoY),Commerce / PIB Note 161199,https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=161199&ModuleId=3&reg=20&lang=1
+Trade,Services Exports Apr-Nov,USD Bn,NA,294.21,Apr-Nov FY27 (+9.60% YoY),Commerce / PIB Note 161199,https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=161199&ModuleId=3&reg=20&lang=1
+Trade,EU-India Goods Trade (2025),EUR Bn,NA,119,2025 (FTA signed Dec 16 2026),EU Commission / PIB 161148,https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements/memo-eu-india-free-trade-agreement-chapter-chapter-summary_en
+Trade,EU Tariff Lines Eliminated (on India),%,NA,90,EU-India FTA Dec 2026 (>90%),EU Commission,https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements/memo-eu-india-free-trade-agreement-chapter-chapter-summary_en
+Trade,India Tariff Lines Eliminated (on EU),%,NA,86,EU-India FTA Dec 2026 (93% value),EU Commission,https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements/memo-eu-india-free-trade-agreement-chapter-chapter-summary_en
+Neighbourhood,MEA Total Outlay,INR Cr,20516.62,22118.97,FY26 BE vs FY27 BE,Union Budget 2026-27 / ORF,https://www.orfonline.org/research/union-budget-2026-27-india-s-foreign-and-security-policy-priorities
+Neighbourhood,Bhutan Aid Allocation,INR Cr,NA,2288.56,FY27 BE,Union Budget 2026-27 / ET,https://m.economictimes.com/news/economy/policy/mea-gets-rs-22118-cr-in-union-budget-for-2026-27/articleshow/127840672.cms
+Neighbourhood,Nepal Aid Allocation,INR Cr,700,800,FY26 BE vs FY27 BE,Union Budget 2026-27 / Sarkaritel,https://www.sarkaritel.com/india-revises-neighbourhood-budget-higher-allocation-for-nepal-afghanistan-lower-for-bangladesh/
+Neighbourhood,Maldives Aid Allocation,INR Cr,600,550,FY26 BE vs FY27 BE,Union Budget 2026-27 / Sarkaritel,https://www.sarkaritel.com/india-revises-neighbourhood-budget-higher-allocation-for-nepal-afghanistan-lower-for-bangladesh/
+Neighbourhood,Sri Lanka Aid Allocation,INR Cr,300,400,FY26 BE vs FY27 BE,Union Budget 2026-27 / Sarkaritel,https://www.sarkaritel.com/india-revises-neighbourhood-budget-higher-allocation-for-nepal-afghanistan-lower-for-bangladesh/
+Neighbourhood,Myanmar Aid Allocation,INR Cr,350,300,FY26 BE vs FY27 BE,Union Budget 2026-27 / Sarkaritel,https://www.sarkaritel.com/india-revises-neighbourhood-budget-higher-allocation-for-nepal-afghanistan-lower-for-bangladesh/
+Neighbourhood,Afghanistan Aid Allocation,INR Cr,100,150,FY26 BE vs FY27 BE,Union Budget 2026-27 / Sarkaritel,https://www.sarkaritel.com/india-revises-neighbourhood-budget-higher-allocation-for-nepal-afghanistan-lower-for-bangladesh/
+Neighbourhood,Bangladesh Aid Allocation,INR Cr,120,60,FY26 BE vs FY27 BE (FY26 RE: 34.48),Union Budget 2026-27 / ET,https://m.economictimes.com/news/economy/policy/mea-gets-rs-22118-cr-in-union-budget-for-2026-27/articleshow/127840672.cms
+Neighbourhood,Chabahar Port Allocation,INR Cr,100,0,FY26 BE (RE: 400) vs FY27 BE,Union Budget 2026-27 / ET,https://m.economictimes.com/news/economy/policy/mea-gets-rs-22118-cr-in-union-budget-for-2026-27/articleshow/127840672.cms
+Defence,MoD Total Budget Allocation,INR Lakh Cr,NA,7.85,FY27 BE (+15.19% vs FY26 BE),MoD / PIB PRID 2222601,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222601&reg=3&lang=2
+Defence,Capital Outlay Share,%,NA,27.95,FY27 BE (Rs 2.19L cr),MoD / Union Budget 2026-27,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222601&reg=3&lang=2
+Defence,Defence Production,INR Lakh Cr,NA,1.78,FY25-26 (+15.6% YoY; 76% PSU),MoD / PIB PRID 2273824,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273824&reg=48&lang=1
+Defence,Defence Exports,INR Cr,23622,38424,FY24-25 vs FY25-26,MoD / PIB Factsheet 150909,https://www.pib.gov.in/FactsheetDetails.aspx?Id=150909&reg=48&lang=2
+Defence,India Military Spend (SIPRI),USD Bn,NA,92.1,2025 (5th largest; 2nd importer),SIPRI (Apr 2026),https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-defence-sector
+Macro,Real GDP YoY Growth,%,8.1,7.9,Q2 FY26 vs Q2 FY27 (2022-23 base),MoSPI / PIB PRID 2343758,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758
+Macro,Primary Sector GVA Growth,%,NA,1.2,Q2 FY27 (Constant Prices),MoSPI / PIB PRID 2343758,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758
+Macro,Secondary Sector GVA Growth,%,NA,9.6,Q2 FY27 (Constant Prices),MoSPI / PIB PRID 2343758,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758
+Macro,Tertiary Sector GVA Growth,%,NA,8.8,Q2 FY27 (Constant Prices),MoSPI / PIB PRID 2343758,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758
+Macro,RBI Policy Repo Rate,%,5.50,6.00,Oct 7 vs Dec 4 2026,RBI Circular 2026-27/322,https://m.rbi.org.in/scripts/FS_Notification.aspx?Id=13775&fn=6&Mode=0
+Tech,Electronics Production,INR Lakh Cr,NA,13.11,2026 est.,MeitY / PIB PRID 2353332,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332
+Tech,Electronics Exports,INR Lakh Cr,NA,4.24,2026 (3rd largest export category),MeitY / PIB PRID 2353332,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332
+Tech,Semicon 2.0 Outlay,INR Lakh Cr,NA,1.275,Cabinet approval 2026,MeitY / PIB PRID 2353332,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332
+Tech,AIKosh Datasets,count,NA,16250,2026 (>16250 datasets / 386 models),MeitY / PIB PRID 2353332,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332
+Energy,Total RE Installed Capacity,GW,253.96,309.70,Nov 2025 vs Nov 2026,MNRE / PIB PRID 2355165,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165
+Energy,Solar Installed Capacity,GW,132.85,180.54,Nov 2025 vs Nov 2026,MNRE / PIB PRID 2355165,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165
+Energy,Wind Installed Capacity,GW,53.99,59.77,Nov 2025 vs Nov 2026,MNRE / PIB PRID 2355165,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165
+Energy,Battery Storage Installed vs Need,GWh,9.3,400.0,Jun 2026 vs est. new-energy need,CSEP / Mercom (Dec 30 2026),https://csep.org/technical-note/behind-cheap-storage-bids-is-an-expensive-leftover/
+Energy,PMUY Avg Refills/Yr (Cap=9),refills/yr,3.00,4.47,2019-20 vs 2024-25 est.,PIB / Union Cabinet Aug 2025,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118208
+Energy,India LPG Consumption YoY,%,0,-8,Jan-Jun 2026 vs Jan-Jun 2025,CEEW citing PPAC (Nov 2026),https://www.ceew.in/publications/clean-cooking-stack-indo-gangetic-plain
+Care,Rural Female LFPR (15+ CWS),%,NA,39.5,Oct 2026 (Male: 78.7%),MoSPI PLFS Oct 2026,https://www.mospi.gov.in/uploads/publications_reports/publications_reports1794821821618_7cec3a56-a5c5-4a5e-a347-3b5e1b5f4a63_Monthly_Bulletin_PLFS_Oct_2026.pdf
+Care,Urban Female LFPR (15+ CWS),%,NA,25.9,Oct 2026 (Male: 75.2%),MoSPI PLFS Oct 2026,https://www.mospi.gov.in/uploads/publications_reports/publications_reports1794821821618_7cec3a56-a5c5-4a5e-a347-3b5e1b5f4a63_Monthly_Bulletin_PLFS_Oct_2026.pdf
+Care,Women Unpaid Caregiving Time,min/day,137,140,TUS 2019 vs TUS 2024 (15-59),MoSPI / PIB PRID 2244899,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244899
+Care,Men Unpaid Caregiving Time,min/day,73,74,TUS 2019 vs TUS 2024 (15-59),MoSPI / PIB PRID 2244899,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244899
+SDGs,NITI SDG 7 Clean Energy,score/100,92,96,2020-21 vs 2023-24,NITI Aayog / PIB PRID 2032857,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2032857
+SDGs,NITI SDG 13 Climate Action,score/100,54,67,2020-21 vs 2023-24,NITI Aayog / PIB PRID 2032857,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2032857
+SDGs,NITI SDG 5 Gender Equality,score/100,48,49,2020-21 vs 2023-24,NITI Aayog / PIB PRID 2032857,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2032857
+SDGs,UN SDSN 2026 India Score,score/100,NA,68.3,2026 (Rank 94/169),UN SDSN SDR 2026,https://sdgtracker.impactmojo.in/
