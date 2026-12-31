@@ -73,5 +73,4 @@ source .venv/bin/activate
 pip install pandas numpy matplotlib openpyxl
 
 python analyze_v3.py         # regenerates data/india_2026_all_spheres.xlsx + charts/chart1–chart8.png
-python build_carousel_v3.py  # regenerates carousel/India_2026_Strategic_Review_v3.pdf (requires Google Chrome)
 ```

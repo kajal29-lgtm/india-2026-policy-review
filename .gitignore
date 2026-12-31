@@ -2,4 +2,4 @@
 __pycache__/
 *.pyc
 .DS_Store
-carousel/carousel_v3.html
+*.html

@@ -17,7 +17,6 @@ A primary-data year-end review across **8 policy, economic, and strategic sphere
   5. `Hurdles_2027` (six concrete 2027 pressures and metrics to watch)
 - **`charts/chart1_trade.png` – `chart8_sdgs.png`** — High-resolution (220 DPI) matplotlib charts in a unified Oxblood–Copper analogous palette.
 - **`analyze_v3.py`** — Rebuilds the 5-tab Excel workbook and all 8 charts from the CSV.
-- **`build_carousel_v3.py`** — Builds the 12-slide HTML and prints the PDF via headless Chrome.
 
 ## Slide-to-Data Index
 
@@ -49,7 +48,6 @@ source .venv/bin/activate
 pip install pandas numpy matplotlib openpyxl
 
 python analyze_v3.py
-python build_carousel_v3.py   # requires Google Chrome installed for headless PDF export
 ```
 
 *Corrections, source updates, or nuances are always welcome via GitHub issues or comments.*
