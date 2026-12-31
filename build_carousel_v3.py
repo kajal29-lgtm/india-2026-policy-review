@@ -650,7 +650,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>Each sphere ahead pairs hard numbers with aftermath &amp; 2027 pressures</span>
-    <span class="pg">02 / 12</span>
   </div>
 </section>
 
@@ -696,7 +695,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>EU–India goods trade: €119B (2025); full-year FY26 exports: $441.5B merch + $421.3B services</span>
-    <span class="pg">03 / 12</span>
   </div>
 </section>
 
@@ -742,7 +740,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>FY27 Budget Estimates (BE); Bangladesh FY26 RE fell to ₹34.48 cr; Bhutan FY26 BE omitted</span>
-    <span class="pg">04 / 12</span>
   </div>
 </section>
 
@@ -788,7 +785,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>SIPRI (Apr 2026): India is 5th largest spender ($92.1B in 2025) &amp; 2nd largest arms importer (2021–25)</span>
-    <span class="pg">05 / 12</span>
   </div>
 </section>
 
@@ -834,7 +830,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>Do not mix Feb 2026 (2022–23 base) GDP series directly with old 2011–12 headlines</span>
-    <span class="pg">06 / 12</span>
   </div>
 </section>
 
@@ -878,7 +873,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>Production estimate ₹13.11 lakh cr in 2026 (MeitY Year-End Review, Dec 2026)</span>
-    <span class="pg">07 / 12</span>
   </div>
 </section>
 
@@ -924,7 +918,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>PMUY avg. refills: 3.00 (FY20) &rarr; 3.68 (FY23) &rarr; ~4.47 est. (FY25) vs. 9-refill subsidy cap</span>
-    <span class="pg">08 / 12</span>
   </div>
 </section>
 
@@ -970,7 +963,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>Monthly PLFS Oct 2026 uses Current Weekly Status (CWS) — distinct from annual Usual Status</span>
-    <span class="pg">09 / 12</span>
   </div>
 </section>
 
@@ -1016,7 +1008,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>SDG 5 (Gender Equality: 49) remains the sole goal in NITI’s Aspirant (&lt;50) band</span>
-    <span class="pg">10 / 12</span>
   </div>
 </section>
 
@@ -1075,7 +1066,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>Built from 2026 primary releases + FICCI Dec 2026 economist survey risk flags</span>
-    <span class="pg">11 / 12</span>
   </div>
 </section>
 
@@ -1114,7 +1104,6 @@ html = f"""<!DOCTYPE html>
 
   <div class="footer">
     <span>Full data folder &amp; charts in first comment &bull; Share or save for 2027</span>
-    <span class="pg">12 / 12</span>
   </div>
 </section>
 
